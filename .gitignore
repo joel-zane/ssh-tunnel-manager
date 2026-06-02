@@ -1,0 +1,15 @@
+# Runtime files
+config.json
+stats.json
+tunnel.log
+.lock
+NUL
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/

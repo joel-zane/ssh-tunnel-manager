@@ -1,0 +1,19 @@
+{
+  "ecs_host": "your-server-ip",
+  "ecs_port": 22,
+  "ssh_user": "root",
+  "ssh_key": "C:\\Users\\your-username\\.ssh\\id_ed25519",
+  "remote_port": 2222,
+  "local_port": 22,
+  "network_wait_seconds": 5,
+  "reconnect_base_delay": 5,
+  "reconnect_max_delay": 60,
+  "health_check_interval": 10,
+  "ip_check_interval": 300,
+  "enable_notifications": true,
+  "enable_auto_start": false,
+  "enable_verification": true,
+  "start_minimized": false,
+  "latency_good": 60,
+  "latency_ok": 150
+}
